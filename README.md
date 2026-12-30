@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="assets/profile-banner.png" alt="V. Priyadharshini — AI / ML Developer" width="100%"/>
@@ -20,6 +21,10 @@
 
 ## 👩‍💻 About Me
 
+<div align="center">
+<img src="assets/profile-photo.webp" alt="Priyadharshini — professional portrait" width="200"/>
+</div>
+
 I'm an AI / ML Developer interested in building practical, production-minded AI solutions. My areas of focus include Machine Learning, Deep Learning, Generative AI, Large Language Models, prompt engineering, Retrieval-Augmented Generation (RAG), and AI agents.
 
 I enjoy learning new technologies, solving real-world problems, and building applications that make workflows more useful and efficient. I have hands-on experience with Python, LangChain, LangGraph, FastAPI, REST APIs, PostgreSQL, workflow automation, and computer vision.
@@ -29,11 +34,7 @@ I enjoy learning new technologies, solving real-world problems, and building app
 - ⚙️ Interested in connecting AI models with APIs and business workflows
 - 📍 Tirupattur, Tamil Nadu, India
 
-<div align="center">
-  <img src="assets/profile-photo.webp" alt="Priyadharshini — profile portrait" width="180" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="assets/profile-photo-alternate.webp" alt="Priyadharshini — alternate portrait" width="180" />
-</div>
+---
 
 ## 🧰 Skills & Technologies
 
@@ -121,8 +122,14 @@ I enjoy learning new technologies, solving real-world problems, and building app
 
 <div align="center">
 
+<img src="assets/profile-photo.webp" alt="Priyadharshini — professional portrait" width="180"/>
+
+<br/>
+
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=Priya-ak&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Priya-ak&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+
+<br/>
 
 <img src="https://streak-stats.demolab.com?user=Priya-ak&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 
