@@ -21,10 +21,6 @@
 
 ## 👩‍💻 About Me
 
-<div align="center">
-<img src="assets/profile-photo.webp" alt="Priyadharshini — professional portrait" width="200"/>
-</div>
-
 I'm an AI / ML Developer interested in building practical, production-minded AI solutions. My areas of focus include Machine Learning, Deep Learning, Generative AI, Large Language Models, prompt engineering, Retrieval-Augmented Generation (RAG), and AI agents.
 
 I enjoy learning new technologies, solving real-world problems, and building applications that make workflows more useful and efficient. I have hands-on experience with Python, LangChain, LangGraph, FastAPI, REST APIs, PostgreSQL, workflow automation, and computer vision.
