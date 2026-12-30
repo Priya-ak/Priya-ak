@@ -1,194 +1,146 @@
+<div align="center">
 
-# V. PRIYADHARSHINI
+<img src="assets/profile-banner.png" alt="V. Priyadharshini — AI / ML Developer" width="100%"/>
+
+</div>
+
+<div align="center">
+
+# Hi there, I'm Priyadharshini 👋
+
 ### AI / ML Developer | Generative AI | LLMs | RAG | AI Agents
 
-<p align="left">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=1000&color=2F80ED&width=600&lines=AI%2FML+Developer;Generative+AI+%7C+LLMs+%7C+RAG;Building+Practical+AI+Solutions" />
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://priya-ak.github.io/portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/v.priyadharshini)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:priyadharshiniak36@gmail.com)
 
-📍 Tirupattur, Tamil Nadu, India  
-📧 [Email](mailto:priyadharshiniak36@gmail.com)  
-🔗 [LinkedIn](https://linkedin.com/in/v.priyadharshini)  
-🌐 [Portfolio](https://priya-ak.github.io/portfolio/)
+</div>
 
 ---
 
 ## 👩‍💻 About Me
 
-I am an **AI / ML Developer** passionate about building practical AI solutions using Machine Learning, Deep Learning, Generative AI and Large Language Models.
+I'm an AI / ML Developer interested in building practical, production-minded AI solutions. My areas of focus include Machine Learning, Deep Learning, Generative AI, Large Language Models, prompt engineering, Retrieval-Augmented Generation (RAG), and AI agents.
 
-I have hands-on experience working with AI agents, prompt engineering, Retrieval-Augmented Generation (RAG), FastAPI REST APIs, PostgreSQL, workflow automation and real-time computer vision pipelines.
+I enjoy learning new technologies, solving real-world problems, and building applications that make workflows more useful and efficient. I have hands-on experience with Python, LangChain, LangGraph, FastAPI, REST APIs, PostgreSQL, workflow automation, and computer vision.
 
-I enjoy exploring new technologies, solving real-world problems and developing intelligent solutions that automate business workflows.
+- 🔭 Interested in **Generative AI, LLM applications, RAG, and AI agents**
+- 🌱 Continuously learning and improving my AI engineering skills
+- ⚙️ Interested in connecting AI models with APIs and business workflows
+- 📍 Tirupattur, Tamil Nadu, India
 
-- 🤖 Interested in Generative AI, LLMs and AI Agents.
-- 🧠 Exploring Machine Learning and Deep Learning.
-- ⚙️ Working with AI automation and API integrations.
-- 🚀 Interested in developing practical, production-minded AI applications.
+<div align="center">
+  <img src="assets/profile-photo.webp" alt="Priyadharshini — profile portrait" width="180" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="assets/profile-photo-alternate.webp" alt="Priyadharshini — alternate portrait" width="180" />
+</div>
 
----
+## 🧰 Skills & Technologies
 
-## 🛠️ Technical Skills
+**Programming**
 
-### Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,html,css" />
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### AI / Machine Learning
-- Machine Learning
-- Deep Learning
-- Natural Language Processing (NLP)
-- Computer Vision
-- Generative AI
-- Large Language Models (LLMs)
-- Prompt Engineering
-- Retrieval-Augmented Generation (RAG)
+**AI & Machine Learning**
 
-### AI Agents & Automation
-- LangChain
-- LangGraph
-- n8n
-- AI Agents
-- Workflow Automation
-- API Integrations
-- Webhooks
-- MCP Servers
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-0B7285?style=for-the-badge)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-6741D9?style=for-the-badge)
+![NLP](https://img.shields.io/badge/NLP-7950F2?style=for-the-badge)
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-1864AB?style=for-the-badge)
+![Generative AI](https://img.shields.io/badge/Generative_AI-8B5CF6?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-5F3DC4?style=for-the-badge)
 
-### Backend & Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,postgres,supabase" />
-</p>
+**AI Agents & Automation**
 
-- FastAPI
-- REST APIs
-- PostgreSQL
-- Supabase
-- SQL
+![LangChain](https://img.shields.io/badge/LangChain-1C7C54?style=for-the-badge)
+![LangGraph](https://img.shields.io/badge/LangGraph-0B7285?style=for-the-badge)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP_Servers-343A40?style=for-the-badge)
 
-### AI / ML Libraries
-<p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv" />
-</p>
+**Backend, Data & Tools**
 
-- NumPy
-- Pandas
-- Scikit-learn
-- TensorFlow
-- PyTorch
-- OpenCV
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit--learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-### LLM Platforms
-- Ollama
-- Google Gemini
-- Claude
-- GPT
+## 💼 Experience
 
-### Cloud & Development Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,git,github,vercel" />
-</p>
-
-- Render
-- Netlify
-- Cloudflare Workers
-- Git
-- GitHub
-
----
-
-## 💼 Professional Experience
-
-### AI Full Stack Developer Intern
-**Entraiot Solutions | Chennai**
-
+### AI Full Stack Developer Intern — Entraiot Solutions, Chennai
 - Worked on AI and IoT solutions for industrial applications.
-- Developed automation workflows integrating AI models and REST APIs.
-- Built scalable AI pipelines and real-time processing systems.
-- Assisted with deployment, testing and optimisation.
+- Contributed to automation workflows integrating AI models and REST APIs.
+- Worked with AI pipelines, real-time processing, deployment, testing, and optimization.
 
-### AI & Machine Learning Intern
-**MentorHints | Remote**
+### AI & Machine Learning Intern — MentorHints, Remote
+- Worked on machine learning models and AI solution projects.
+- Practised data preprocessing and feature engineering.
+- Built foundational experience across AI and machine learning concepts.
 
-- Developed and optimised machine learning models.
-- Performed data preprocessing and feature engineering.
-- Collaborated on AI solution development projects.
+## 🚀 Featured Projects
 
----
+### 1. LedgerFlow AI — GST Invoice Processing & Approval System
+- Processes PDF, JPG, and PNG invoices using OCR and LLM-based extraction.
+- Uses PyMuPDF, Tesseract OCR, and LLMs including Qwen 2.5 via Ollama and Gemini.
+- Includes GSTIN check-digit validation, exact decimal arithmetic, duplicate detection, and purchase-order matching.
+- Supports multi-level approval routing, audit logging, database storage, and Excel reporting.
 
-## 🚀 Project Experience
+### 2. AI Driver Safety System — Computer Vision
+- Focuses on detecting driver distraction and drowsiness.
+- Uses OpenCV face detection and a continuous frame-processing pipeline for AI inference.
+- Designed for real-time driver-monitoring use cases.
 
-### 1. LedgerFlow AI – GST Invoice Processing & Approval System
-**Technologies:** Python, OCR, LLMs, PostgreSQL
-
-- Built an AI-based accounts-payable solution to extract structured information from PDF and image invoices.
-- Integrated PyMuPDF, Tesseract OCR and LLMs for invoice processing.
-- Implemented GST validation, duplicate detection and purchase-order matching.
-- Designed multi-level approval workflows and audit logging.
-
-### 2. AI Driver Safety System – Computer Vision
-**Technologies:** Python, OpenCV, Computer Vision
-
-- Developed a real-time driver monitoring system.
-- Implemented face detection using OpenCV.
-- Built a frame-processing pipeline to detect driver distraction and drowsiness.
-
-### 3. Coloring Book Studio – KDP Publishing Application
-**Technologies:** Web Application Development, Render
-
-- Developed and deployed a web application on Render.
-- Built a step-by-step workflow for coloring-book planning, illustration and layout.
-- Implemented print requirement validation to reduce manual publishing work.
-
----
+### 3. Coloring Book Studio — KDP Publishing Application
+- A publishing workflow application deployed on Render.
+- Supports a guided process for illustration, layout, and validation.
+- Helps reduce manual publishing work and check print requirements.
 
 ## 🎓 Education
 
-**B.Sc. Mathematics**  
-Sacred Heart College, Tirupattur  
-July 2022 – April 2025
-
-**AI / ML Program**  
-MentorHints  
-June 2025 – March 2026
-
----
+- **B.Sc. Mathematics** — Sacred Heart College, Tirupattur  
+  July 2022 – April 2025
+- **AI & Machine Learning Program** — MentorHints  
+  June 2025 – March 2026
 
 ## 📜 Certifications
 
-- Artificial Intelligence & Machine Learning – MentorHints
+- AI & Machine Learning — MentorHints
 - Generative AI and Prompt Engineering
 - Python Programming
 
----
+## 📊 GitHub Overview
 
-## 📊 GitHub Statistics
+<div align="center">
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Priya-ak&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Priya-ak&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Priya-ak&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Priya-ak&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Priya-ak&theme=tokyonight&hide_border=true" />
-</p>
+<img src="https://streak-stats.demolab.com?user=Priya-ak&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 
----
+</div>
 
 ## 🤝 Let's Connect
 
-I am always interested in learning, collaborating and building innovative solutions in AI and Machine Learning.
+I'm always interested in learning, collaborating, and building useful technology.
 
-<p align="left">
-  <a href="https://linkedin.com/in/v.priyadharshini">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="mailto:priyadharshiniak36@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
-  </a>
-  <a href="https://github.com/Priya-ak">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
-  </a>
-</p>
+- **Portfolio:** https://priya-ak.github.io/portfolio/
+- **LinkedIn:** https://linkedin.com/in/v.priyadharshini
+- **Email:** priyadharshiniak36@gmail.com
+- **GitHub:** https://github.com/Priya-ak
 
-⭐ Thanks for visiting my profile!
+<div align="center">
+
+### ✨ Dream • Learn • Build • Innovate
+
+*Thanks for visiting my profile!*
+
+</div>
