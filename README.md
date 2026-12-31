@@ -119,9 +119,6 @@ I enjoy learning new technologies, solving real-world problems, and building app
 
 <div align="center">
 
-<a href="https://github.com/Priya-ak">
-  <img src="assets/profile-photo.webp" alt="Priyadharshini's Profile Photo" width="180"/>
-</a>
 
 <br/><br/>
 
