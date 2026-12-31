@@ -114,20 +114,28 @@ I enjoy learning new technologies, solving real-world problems, and building app
 - Generative AI and Prompt Engineering
 - Python Programming
 
+
 ## 📊 GitHub Overview
 
 <div align="center">
 
-<img src="assets/profile-photo.webp" alt="Priyadharshini — professional portrait" width="180"/>
+<a href="https://github.com/Priya-ak">
+  <img src="assets/profile-photo.webp" alt="Priyadharshini's Profile Photo" width="180"/>
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/Priya-ak">
+  <img src="https://streak-stats.demolab.com?user=Priya-ak&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+</a>
 
 <br/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Priya-ak&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Priya-ak&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+**Visit my GitHub profile to explore my repositories and projects.**
 
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Priya-ak&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+<a href="https://github.com/Priya-ak">
+  <img src="https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github" alt="Visit GitHub Profile"/>
+</a>
 
 </div>
 
